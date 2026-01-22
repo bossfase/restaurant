@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trattoria Del Corso</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+    }
+
+    .topContainer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-image: url("Image/Italy.png");
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      height: 35px;
+      text-align: center;
+    }
+
+    .ueberschrift {
+      font-family: "Great Vibes", cursive;
+      color: #4d3403;
+      font-size: large;
+    }
+
+    .hero {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-image: url("Image/hero.png");
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      height: 200px;
+      text-align: center;
+
+    }
+
+    .heroText {
+      font-family: "Rouge Script", cursive;
+      color: rgb(252, 243, 227);
+      font-size: xx-large;
+    }
+
+    .page-wrapper {
+      display: flex;
+      min-height: calc(100vh - 260px);
+    }
+
+    .gruen {
+      width: 50px;
+      background-color: #009246;
+    }
+
+    .rot {
+      width: 50px;
+      background-color: #ce2b37;
+    }
+
+    .main-content {
+      flex: 1;
+      background-color: #fff;
+      display: block;
+    }
+
+    /* --- Bild + Text nebeneinander und responsiv --- */
+    .mitte-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 3vw;
+      width: 100%;
+      max-width: 1100px;
+    }
+
+    .bild {
+      flex: 0 0 40%;
+    }
+
+    .bild img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 80% 100%;
+    }
+
+    .text {
+      flex: 1;
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    .texte {
+      font-family: "Josefin Sans", sans-serif;
+      font-optical-sizing: auto;
+      font-weight: 200;
+      font-style: normal;
+      color: #4d3403;
+      font-size: clamp(12px, 3vw, 22px);
+    }
+
+    .button-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 250vm;
+      margin-top: 30px;
+    }
+
+    .bild-button {
+      border: none;
+      background: none;
+      padding: 0;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .bild-button:hover {
+      transform: scale(1.05);
+    }
+
+    .bild-button img {
+      width: clamp(100px, 15vw, 250px);
+      height: auto;
+      object-fit: cover;
+    }
+
+    /* --- Info-Boxen nebeneinander mit Strichbild --- */
+    .info-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 15px;
+      flex-wrap: nowrap;
+      padding: 10px;
+    }
+
+    .info-box {
+      flex: 1 1 0;
+      min-width: 150px;
+      text-align: center;
+    }
+
+    .divider img {
+      height: 100px; /* feste Höhe, kleiner */
+      width: 5px;   /* feste Breite, dünner Strich */
+      display: block;
+      margin: 0 auto;
+      padding: 5px;
+    }
+
+    .texteZwei {
+      font-family: "Josefin Sans", sans-serif;
+      font-weight: 200;
+      color: #4d3403;
+      font-size: clamp(12px, 2vw, 50px);
+    }
+
+      .zwischenbild {
+    width: 100%;      /* Bild füllt die komplette Breite */
+    height: auto;     /* Höhe passt sich proportional an */
+    display: block;   /* kein zusätzlicher Abstand */
+    margin: 0;        /* kein Abstand rundherum */
+    position: relative; 
+    margin-top: 10px;
+  }
+
+
+  </style>
+</head>
+
+<body>
+
+  <div class="topContainer">
+    <p class="ueberschrift">Trattoria Del Corso</p>
+  </div>
+
+  <div class="hero">
+    <p class="heroText">“Ein Stück Sizilien im Herzen Brandenburgs“</p>
+  </div>
+
+  <div class="page-wrapper">
+    <div class="gruen"></div>
+
+    <div class="main-content">
+      <div class="mitte-wrapper">
+        <div class="bild">
+          <img src="Image/mitte.png" alt="Gericht aus der Trattoria" style="margin-left: 20px; margin-top:20px">
+        </div>
+        <div class="text">
+          <p class="texte" style="padding: 20px; margin-left:10px">
+            Seit 2013 bringt die Trattoria Del Corso echtes sizilianisches Lebensgefühl nach Brandenburg – mit hausgemachter Pasta, feinen Weinen und traditionellen Gerichten voller Liebe und Geschmack.
+          </p>
+        </div>
+      </div>
+
+      <p style="color: #84593d; text-align:center">_______________________________________________</p>
+
+      <div class="button-container" style="margin-top: 50px;">
+        <button class="bild-button" onclick="window.location.href='seite1.html'">
+          <img src="Image/Speisekarte.png" alt="Bild 1" style="margin-left: 10px">
+        </button>
+        <button class="bild-button" onclick="window.location.href='seite2.html'">
+          <img src="Image/Weinkarte.png" alt="Bild 2">
+        </button>
+        <button class="bild-button" onclick="window.location.href='seite3.html'">
+          <img src="Image/Kontakt.png" alt="Bild 3" style="margin-right: 10px">
+        </button>
+      </div>
+
+      
+
+      <p class="texteZwei" style="text-align: center; text-decoration: underline; margin-top:25px;font-weight: 300;">
+        Anschrift und Öffnungszeiten
+      </p>
+
+      <div class="info-container">
+        <div class="info-box">
+          <p class="texteZwei" style="line-height: 1.5; font-weight: 300;">
+            Täglich von 11:00 bis 22:00 Uhr<br>
+            Letzte Bestellannahme: 21:00 Uhr<br>
+            Take-away möglich
+          </p>
+        </div>
+
+        <div class="divider">
+          <img src="Image/strichbild.png" alt="Strich">
+        </div>
+
+        <div class="info-box">
+          <p class="texteZwei" style="line-height: 1.5; font-weight: 300;">
+            Steinstraße 50, 14776<br>
+            Brandenburg an der Havel
+          </p>
+        </div>
+      </div>
+<img src="Image/zwischen.png" alt="zwischenbild" class="zwischenbild">
+
+<p class="texteZwei" style=" text-align:center; margin-left:20%; margin-right:20%; font-weight:300; text-decoration: underline; margin-bottom:15px">
+  Ambiente & Kapazität
+</p>
+      <p class="texteZwei" style=" margin-left:20%; margin-right:20%; line-height: 1.5;">
+        Innenbereich: ca. 50 Sitzplätze<br>
+        Terrasse: ca. 64 Plätze (April bis September geöffnet)<br>
+        Wir bieten Planung für Geburtstage, Familien- oder Firmenfeiern an
+        Indviduelle Rücksprache über Möglichkeiten
+      </p>
+
+</div>
+
+    <div class="rot"></div>
+  </div>
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <p>„Ein Stück Sizilien im Herzen Brandenburgs“</p>
+
+    <img src="Image/mitte.png" alt="Gericht aus der Trattoria">
+
+    <p>
+      Seit 2013 bringt die Trattoria Del Corso echtes sizilianisches Lebensgefühl nach Brandenburg –
+      mit hausgemachter Pasta, feinen Weinen und traditionellen Gerichten voller Liebe und Geschmack.
+    </p>
+
+    <hr>
+
+    <button onclick="window.location.href='seite1.html'">
+      <img src="Image/Speisekarte.png" alt="Speisekarte">
+    </button>
+
+    <button onclick="window.location.href='seite2.html'">
+      <img src="Image/Weinkarte.png" alt="Weinkarte">
+    </button>
+
+    <button onclick="window.location.href='seite3.html'">
+      <img src="Image/Kontakt.png" alt="Kontakt">
+    </button>
+
+    <h2>Anschrift und Öffnungszeiten</h2>
+
+    <p>
+      Täglich von 11:00 bis 22:00 Uhr<br>
+      Letzte Bestellannahme: 21:00 Uhr<br>
+      Take-away möglich
+    </p>
+
+    <img src="Image/strichbild.png" alt="Trennlinie">
+
+    <p>
+      Steinstraße 50, 14776<br>
+      Brandenburg an der Havel
+    </p>
+
+    <img src="Image/zwischen.png" alt="Zwischenbild">
+
+    <h2>Ambiente & Kapazität</h2>
+
+    <p>
+      Innenbereich: ca. 50 Sitzplätze<br>
+      Terrasse: ca. 64 Plätze (April bis September geöffnet)<br>
+      Wir bieten Planung für Geburtstage, Familien- oder Firmenfeiern an.<br>
+      Individuelle Rücksprache über Möglichkeiten.
+    </p>

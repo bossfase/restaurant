@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trattoria Del Corso</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Goudy+Bookletter+1911&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .speisekarte{
+      text-align: center;
+      font-size: 2vw;
+      margin-left: 10vw;
+      margin-right: 10vw;
+    }
+
+    .speisekarteCon{
+      width: 60%;
+      border-style: solid;
+      margin: auto;
+    }
+    
+    .speisekarteText{
+      text-align: left;
+      margin: 2rem auto;
+    }
+
+    @media screen and (max-width: 770px){
+      .einleitung {
+        margin-left: 10vw;
+        margin-right: 10vw;
+        align-items: center;
+      }
+
+      .einleitung p{
+        font-size: 3vw ;
+        margin: 0 2vw;
+      }
+
+      .button_container{
+        display: flex;
+        justify-content: space-between;
+      }
+      
+      .button_container img{
+        width: 25vw; 
+        height: auto; 
+      }
+
+      .infoSpalte h2{
+        font-size: 5vw;
+      }
+
+      .infoSpalte_text p{
+        font-size: 2.7vw;
+      }
+
+      .am h2{
+        font-size: 5vw;
+      }
+
+      .am p{
+        font-size: 3vw;
+        margin: 2vw 10vw;
+        line-height: 5.5vw;
+      }
+      .speisekarte_Abschnitt{
+        width: 80vw;
+      }
+      .speisekarte{
+        font-size: 2.5vw;
+        margin-left: 10vw;
+        margin-right: 10vw;
+      }
+    }
+
+    @media screen and (max-width: 450px){
+      body{
+        padding: 0;
+        margin: 0;
+        background-image: url("Image/hintergrund.png");
+        background-position: center;
+        background-size:100%;
+        background-repeat: repeat-y;
+      }
+      .einleitung {
+        display: block;
+        text-align: center;
+        margin-left: 10vw;
+        margin-right: 10vw;
+      }
+
+      .einleitung img{
+        width: 15rem;
+        text-align: center;
+      }
+      
+      .einleitung p{
+        margin: 1rem 2rem;
+        font-size:4vw;
+      }
+
+      .button_container{
+        display: block;
+      }
+
+      .button_container img{
+        width: 13rem;
+        height: auto;
+        margin-bottom: 2vw;
+      }
+            
+      .infoSpalte_text{
+        display: block;
+      }
+      
+      .infoSpalte_text p{
+        font-size: 4vw;
+      }
+      
+      .strich{
+        margin-bottom: 2vw;
+        border-bottom: 0.1vw solid #4d3403;
+        width: 50vw;
+        margin: 0 auto;
+      }
+      
+      .am p{
+        font-size: 3.5vw;
+        line-height: 6vw;
+        margin: 2vw 10vw;
+      }
+
+      .speisekarte{
+        font-size: 3vw;
+        margin-left: 10vw;
+        margin-right: 10vw;
+      }
+      
+      .speisekarte_Abschnitt{
+        width: 100%;
+        margin-top: 5vw;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <div class="top">
+      <h1>Trattoria Del Corso</h1>
+    </div>
+
+    <div class="hero">
+      <p>"Ein Stück Sizilien im Herzen Brandenburgs"</p>
+    </div>
+
+    <div class="einleitung">
+      <img src="Image/mitte.png" alt="Gericht aus der Trattoria">
+      <p>
+        Seit 2013 bringt die Trattoria Del Corso echtes sizilianisches Lebensgefühl nach Brandenburg –
+        mit hausgemachter Pasta, feinen Weinen und traditionellen Gerichten voller Liebe und Geschmack.
+      </p>
+    </div>
+
+    <div class="button_container">
+      <button onclick="window.location.href='seite1.html'">
+        <img class="button_container_img" src="Image/Speisekarte.png" alt="Bild 1">
+      </button>
+      <button onclick="window.location.href='seite2.html'">
+        <img class="button_container_img" src="Image/Weinkarte.png" alt="Bild 2">
+      </button>
+      <button onclick="window.location.href='seite3.html'">
+        <img class="button_container_img" src="Image/Kontakt.png" alt="Bild 3">
+      </button>
+    </div>
+
+    <div class="infoSpalte">
+      <h2>Anschrift und Öffnungszeiten</h2>
+      <div class="infoSpalte_text">
+        <p>
+          Täglich von 11:00 bis 22:00 Uhr<br>
+          Letzte Bestellannahme: 21:00 Uhr<br>
+          Take-away möglich
+        </p>
+        <div class="strich"></div>
+        <p>
+          Steinstraße 50, 14776<br>
+          Brandenburg an der Havel
+        </p>
+      </div>
+    </div>
+
+    <div class="zwischenBild_Container">
+      <img class="zwischenBild" src="Image/zwischen.png" alt="Zwischenbild">
+    </div>
+
+    <div class="am">
+      <h2>Ambiente & Kapazität</h2>
+      <p>
+        Innenbereich: ca. 50 Sitzplätze<br>
+        Terrasse: ca. 64 Plätze (April bis September geöffnet)<br>
+        Wir bieten Planung für Geburtstage, Familien- oder Firmenfeiern an.<br>
+        Individuelle Rücksprache über Möglichkeiten.
+      </p>
+    </div>
+
+    <div class="speisekarte_Abschnitt_Container">
+      <img class="speisekarte_Abschnitt" src="Image/speisekarte_Abschnitt.png" alt="Speisekarte Abschnitt">
+    </div>
+
+    <p class="speisekarte">
+      Authentische sizilianische Küche: frisch, hausgemacht und mit Liebe zubereitet.<br>
+      Von Antipasti bis Pasta, von Fisch bis Fleisch, bei uns schmeckt man Italien.
+    </p>
+    
+    <div class="speisekarteCon">
+      <h2 class="speisekarteText" style="margin-top: 2vw;">Rindfleischgerichte</h2>     
+      <p class="speisekarteText">
+        Argentinisches Rumpsteak mit verschiedenen Saucen (Rahm, Pfeffer, Steinpilz, Parmesan-Trüffel)<br>
+        19,50–21,50 €<br><br>
+        Rinderfilet mit denselben Varianten – 23,50–25,50 €<br><br>
+        Beilagen: Rosmarinkartoffeln & Gemüse<br><br>
+        (alternativ Pommes, Kroketten, Pasta, Reis gegen Aufpreis)
+      </p>
+      
+      <h2 class="speisekarteText">Fischgerichte</h2>     
+      <p class="speisekarteText">
+        Zanderfilet in Weißwein-Knoblauchsauce – 17,50 €<br><br>
+        Lachsfilet vom Grill / in Pfeffersauce – 18,50–19,50 €<br><br>
+        Garnelen (8/12) in Weißwein-Knoblauchsauce – 19,50 €<br><br>
+        Gleiche Beilagenoptionen wie bei Fleisch
+      </p>
+    </div>
+
+  </div>
+</body>
+</html>
